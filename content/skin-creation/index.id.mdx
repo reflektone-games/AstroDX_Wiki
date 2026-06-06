@@ -1,0 +1,148 @@
+---
+title: Membuat Skin
+---
+import { PageCard } from '@/components/PageCard.tsx'
+import { File, Folder, Files } from 'fumadocs-ui/components/files';
+
+## Pendahuluan
+
+Skin memungkinkan Anda menyesuaikan tampilan not.
+Di panduan ini, Anda akan belajar cara membuat skin kustom.
+Pada akhir panduan, Anda akan memahami konsep pembuatan skin dan dapat membuat skin sendiri.
+
+<Callout type="warning">
+
+    Panduan ini ditulis untuk **AstroDX v2.1.0 dan yang lebih baru**.
+    Kustomisasi skin tidak tersedia di versi game yang lebih lama.
+
+</Callout>
+
+## Persyaratan
+
+- Komputer dengan sistem operasi yang mampu membuat folder dan mengedit berkas.
+- Editor kode seperti [Zed](https://zed.dev/) atau [Visual Studio Code](https://code.visualstudio.com/).
+- Berkas gambar untuk digunakan sebagai tekstur not. Anda dapat membuatnya menggunakan [paint.net](https://www.getpaint.net/), [GIMP](https://gimp.org), [Canva](https://www.canva.com/), [Affinity](https://www.affinity.studio/), atau perangkat lunak pengedit gambar lainnya.
+- Sedikit pengetahuan tentang JSON. Anda dapat belajar melalui video seperti ini: [Learn JSON in 10 Minutes](https://www.youtube.com/watch?v=iiADhChRriM)
+
+
+## Langkah 1 - Mendefinisikan Skin
+
+<Callout type="info">
+
+    A skin in AstroDX is a folder containing a **manifest file** and **image files**.
+    The game looks for the manifest file to determine the skin name and designer name, as well as texture configurations for each image the game uses.
+
+</Callout>
+
+Create a folder on your computer. This folder will contain files for your custom skin, and we'll eventually package this folder to be used by AstroDX.
+
+Inside this folder, create a file and name it `skin.json`. This file contains information to specify how the skin should be loaded.
+
+<Callout type="info">
+
+    You can create a json file by renaming a text file. Turn on **show extensions** in your file manager to change `.txt` to `.json`.
+    You can also use your code editor to create a file called `skin.json` directly.
+
+</Callout>
+
+Open `skin.json` and write down the following text:
+
+```json title="skin.json"
+{
+    "name": "My First Skin",
+    "designer": "Your name here"
+}
+```
+
+This file lets the game describe the skin as `My First Skin`, and the designer as `Your name here`.
+
+## Step 2 - Adding Textures
+
+<Callout type="info">
+
+    A skin in AstroDX is a folder containing a **manifest file** and **image files**.
+    The game looks for the manifest file to determine the skin name and designer name, as well as texture configurations for each image the game uses.
+
+</Callout>
+
+Create a folder on your computer. This folder will contain files for your custom skin, and we'll eventually package this folder to be used by AstroDX.
+
+Inside this folder, create a file and name it `skin.json`. This file contains information to specify how the skin should be loaded.
+
+<Callout type="info">
+
+    You can create a json file by renaming a text file. Turn on **show extensions** in your file manager to change `.txt` to `.json`.
+    You can also use your code editor to create a file called `skin.json` directly.
+
+</Callout>
+
+Open `skin.json` and write down the following text:
+
+```json title="skin.json"
+{
+    "name": "My First Skin",
+    "designer": "Your name here"
+}
+```
+
+This file lets the game describe the skin as `My First Skin`, and the designer as `Your name here`.
+
+## Step 3 – Compressing the Folder
+
+This is identical to installing levels. AstroDX is able to identify that you're installing a skin instead of a level.
+
+Compress the folder like this:
+
+<Files>
+    <Folder name="my-skin.zip (The name of the file doesn't matter)" defaultOpen>
+      <Folder name="my-skin" defaultOpen>
+        <File name="skin.json" />
+        <File name="tap.png" />
+      </Folder>
+    </Folder>
+</Files>
+
+<Callout type="idea">
+    Notice that `my-skin.zip` **contains** the skin folder.
+</Callout>
+
+Then, rename the `.zip` file into an `.adx` file to let AstroDX recognize the file.
+
+If you're on a mobile device, in your file browser, long press on the `.zip` file, and find the **Rename** option to rename the file:
+
+<Files>
+    <File name="my-skin.zip (Old)" />
+    <File name="my-skin.adx (Rename to this)" />
+</Files>
+
+<Callout type="info">
+    If you can't rename the file extension, you can also rename the file to `(name).adx.zip`.
+</Callout>
+
+Your file is fully prepared. In the next step, we'll install the file into AstroDX.
+
+## Step 4 – Opening the `.adx` File
+
+On your mobile device, tap on the `.adx` file, a menu should pop up prompting you what app you want to open the file with. Select **AstroDX**.
+
+If AstroDX isn't an option, press and hold on the `.adx` file to share the file. In the share menu, select **AstroDX**.
+
+AstroDX should now open up and show you a progress bar.
+Once the progress bar finishes, you can find the skin in Settings -> Theme.
+
+<Callout title="My file manager doesn't have 'Open with' or 'Share'" type="info">
+
+    Try other file managers:
+
+    - [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
+    - [Android SAF](https://play.google.com/store/apps/details?id=com.marc.files)
+
+</Callout>
+
+## Conclusion
+
+You've successfully completed the skin creation guide! You can learn more about the manifest in the skin manifest documentation.
+
+<Cards>
+    <PageCard slug="skin-creation/manifest" />
+</Cards>

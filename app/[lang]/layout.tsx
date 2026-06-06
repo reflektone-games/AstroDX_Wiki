@@ -38,6 +38,18 @@ const { provider } = defineI18nUI(i18n, {
     es: {
       displayName: "Español",
     },
+    id: {
+      displayName: "Bahasa Indonesia",
+      search: "Cari...",
+      chooseLanguage: "Ubah bahasa",
+      chooseTheme: "Ubah tema",
+      editOnGithub: "Sunting di GitHub",
+      lastUpdate: "Terakhir diperbarui",
+      nextPage: "Halaman berikutnya",
+      previousPage: "Halaman sebelumnya",
+      searchNoResult: "Tidak ada hasil pencarian",
+      toc: "Daftar isi",
+    },
   },
 });
 
