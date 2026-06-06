@@ -1,0 +1,74 @@
+---
+title: Pertanyaan yang Sering Diajukan
+---
+
+import { Accordion, Accordions } from 'fumadocs-ui/components/accordion';
+
+### Masalah Umum
+
+<Accordions type="single">
+
+    <Accordion title="Kesalahan: `IOException: Permission denied`">
+
+        Ini kemungkinan besar disebabkan oleh pengelola berkas (file manager) yang memiliki izin tinggi, sehingga AstroDX tidak dapat membaca level yang telah dimodifikasi.
+        Untuk memperbaikinya, gunakan metode yang kami rekomendasikan di https://wiki.astrodx.com/en/install/android
+
+    </Accordion>
+
+</Accordions>
+
+### Instalasi Android
+
+<Accordions type="single">
+
+    <Accordion title="Memperbarui dari 1.x">
+        1. Cadangkan (backup) level Anda, bersama berkas chart-meta.fufu ke lokasi di luar folder com.Reflektone.MaipadDX
+        2. Copot (uninstall) game
+        3. Instal versi 2.0, buka game setidaknya sekali
+        4. Tutup game
+        5. Migrasikan level Anda ke com.Reflektone.AstroDX/files/levels/
+        6. Salin chart-meta.fufu Anda ke dalam com.Reflektone.AstroDX/files/ (buat salinan cadangan jika konversi gagal)
+        7. Jalankan game
+    </Accordion>
+
+    <Accordion title="Memperbarui dari 2.0.0.beta.pre.89 ke 2.0.0.beta.pre.90+">
+        1. Cadangkan level Anda, bersama berkas cache ke lokasi di luar com.Reflektone.AstroDX
+        2. Copot game
+        3. Instal versi yang lebih baru, buka game setidaknya sekali
+        4. Tutup game
+        5. Migrasikan semua berkas kembali
+        6. Jalankan game
+    </Accordion>
+
+    <Accordion title="Memperbarui dari 2.0.0.beta.pre.98 ke versi terbaru">
+        Untuk memigrasikan skor Anda dengan benar, unduh, instal dan jalankan sebuah versi checkpoint.
+
+        1. Unduh 2.0.0.beta.2.patch.8
+        2. Instal dan jalankan pembaruan
+        3. Unduh versi terbaru permainan
+        4. Instal dan jalankan permainan
+    </Accordion>
+
+</Accordions>
+
+### Pelaporan Kesalahan
+
+<Accordions type="single">
+
+    <Accordion title="Di mana saya melaporkan bug?">
+
+        Anda dapat mengirim masalah (issue) melalui [GitHub](https://github.com/2394425147/astrodx/issues/new/choose).
+
+    </Accordion>
+
+    <Accordion title="Bagaimana cara menemukan log kesalahan lengkap?">
+
+        Log kesalahan disimpan di berkas lokal game.
+
+        Pada Android, disimpan di `/sdcard/Android/data/com.Reflektone.AstroDX/files/`.
+
+        Pada iOS, disimpan di aplikasi Files -> On My iPad/iPhone -> AstroDX.
+
+    </Accordion>
+
+</Accordions>
