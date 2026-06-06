@@ -1,0 +1,140 @@
+---
+title: Android
+description: Pelajari cara memainkan level kustom di AstroDX (Android)
+---
+
+import { Accordion, Accordions } from "fumadocs-ui/components/accordion";
+import { File, Folder, Files } from 'fumadocs-ui/components/files';
+import { PageCard } from '@/components/PageCard.tsx'
+
+
+![AstroDX Android Installation Banner](media/androidguidebanner.webp)
+
+
+### Pendahuluan
+
+Di panduan ini, Anda akan mempelajari cara memainkan level kustom di Android.
+Setelah selesai, Anda akan berhasil menginstal sebuah level ke AstroDX, dan AstroDX akan menampilkannya di menu pemilihan lagu.
+
+<Callout type="info">
+
+    Panduan ini dapat diselesaikan di ponsel Anda, tidak perlu komputer.
+
+</Callout>
+
+<Callout type="warning">
+
+    Panduan ini ditulis untuk **AstroDX v2.0.0 Beta 2 Patch 4 dan yang lebih baru**.
+    Jika Anda menggunakan versi lebih lama, kami sarankan untuk memperbarui.
+
+</Callout>
+
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube-nocookie.com/embed/9rr9Ygmyymw?si=tTR3jRaRGG2r56bf"
+  title="YouTube video player"
+  frameBorder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allowFullScreen
+></iframe>
+Lihat juga
+[video](https://www.youtube-nocookie.com/embed/9rr9Ygmyymw?si=tTR3jRaRGG2r56bf)
+untuk panduan visual tentang pengaturan permainan.
+
+
+## Persyaratan
+
+Untuk menyelesaikan panduan ini, Anda memerlukan:
+
+- Perangkat Android dengan AstroDX terinstal dan **telah dijalankan setidaknya sekali**. Anda dapat memeriksa [Hello, AstroDX!](/) untuk informasi unduhan.
+- Level kustom **berukuran kurang dari 2GB** di perangkat Anda, termasuk setidaknya file track dan maidata. Anda dapat menemukannya melalui [server Discord kami](https://invite.astrodx.com/).
+
+## Langkah 1 – Mengompres File Anda
+
+Jika level kustom Anda bukan file `.zip`, kompres menjadi arsip ZIP.
+AstroDX hanya menginstal level dari file `.zip`.
+
+Sebagai contoh, jika Anda memiliki folder level bernama "level":
+
+<Files>
+  <Folder name="level" defaultOpen>
+    <File name="maidata.txt" />
+    <File name="track.ogg" />
+    <File name="bg.jpg" />
+  </Folder>
+</Files>
+
+Maka Anda harus mengompresnya seperti ini:
+
+<Files>
+    <Folder name="level.zip (Nama file zip tidak penting)" defaultOpen>
+        <Folder name="level" defaultOpen>
+          <File name="maidata.txt" />
+          <File name="track.ogg" />
+          <File name="bg.jpg" />
+        </Folder>
+    </Folder>
+</Files>
+
+<Callout type="idea">
+    Perhatikan bahwa `level.zip` **berisi** folder level.
+</Callout>
+
+Sekarang Anda memiliki file `.zip` yang dapat diproses AstroDX, tetapi untuk membiarkan AstroDX membukanya, Anda perlu mengganti nama file tersebut pada langkah berikutnya.
+
+## Langkah 2 – Mengganti Nama `.zip`
+
+Ganti nama file `.zip` menjadi `.adx` agar AstroDX mengenali file tersebut sebagai level yang akan diinstal.
+
+Jika Anda menggunakan perangkat mobile, pada pengelola berkas, tekan lama pada file `.zip` dan pilih opsi **Ganti nama** untuk mengubah ekstensi:
+
+<Files>
+    <File name="level.zip (Sebelumnya)" />
+    <File name="level.adx (Ganti nama ke ini)" />
+</Files>
+
+<Callout type="info">
+    Jika Anda tidak dapat mengganti ekstensi, Anda juga dapat mengganti nama file menjadi `(nama).adx.zip`.
+</Callout>
+
+File Anda sekarang siap. Pada langkah berikutnya, kita akan menginstalnya ke AstroDX.
+
+## Langkah 3 – Membuka File `.adx`
+
+Di perangkat Anda, ketuk file `.adx`, sebuah menu akan muncul meminta aplikasi yang ingin digunakan untuk membuka file. Pilih **AstroDX**.
+
+Jika AstroDX tidak muncul sebagai opsi, tekan dan tahan file `.adx` lalu pilih Bagikan (share), kemudian pilih **AstroDX** pada menu berbagi.
+
+AstroDX akan membuka dan menampilkan bilah progres.
+Setelah selesai, buka menu pemilihan lagu untuk melihat level yang telah diinstal.
+Anda sekarang berhasil memasang level kustom. Yay!
+
+<Callout title="Pengelola berkas saya tidak memiliki 'Open with' atau 'Share'" type="info">
+
+    Coba pengelola berkas lain:
+
+    - [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
+    - [Android SAF](https://play.google.com/store/apps/details?id=com.marc.files)
+
+</Callout>
+
+AstroDX akan secara otomatis menginstal level tergantung pada isi arsip [penjelasan arsip ADX](https://astrodx.notion.site/ADX-Archive-Details-a8346048819a40b18f0a6c014c19b0b3?pvs=74).
+
+## Penutup
+
+Sekarang Anda berhasil menginstal sebuah level, Anda mungkin tertarik mempelajari bagaimana AstroDX mengenali berbagai tata letak file `.adx`.
+
+Misalnya, apakah Anda pernah mencoba menaruh beberapa level dalam satu file `.adx`?
+
+<Cards>
+    <PageCard slug="install-logic" />
+</Cards>
+
+<Callout type="info" title="Saya benar-benar tidak ingin membaca ini.">
+
+    Santai saja, hubungi @davidscann di Discord AstroDX.
+    **Pastikan beri tahu bahwa Anda memilih untuk tidak membaca panduannya terlebih dahulu.**
+
+</Callout>
